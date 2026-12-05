@@ -7,12 +7,12 @@ const IDLE_MS = 45000;
 
 // 6 toppings on screen: 3 solids + 3 liquids. The 3rd liquid is a per-machine slot.
 const TOPPINGS = {
-  granola:  { type: 'solid',  name: 'Granola crunchy', img: 'assets/t-granola.png' },
-  oreo:     { type: 'solid',  name: 'Oreo', img: 'assets/t-oreo.png' },
-  pacoca:   { type: 'solid',  name: 'Paçoca (Cacahuete dulce)', img: 'assets/t-pacoca.png' },
-  frutos:   { type: 'liquid', name: 'Salsa de frutos rojos', img: 'assets/t-frutos.png' },
-  choco:    { type: 'liquid', name: 'Chocolate blanco y nocciola', img: 'assets/t-choco.png' },
-  pistacho: { type: 'liquid', name: 'Crema de pistacho', img: 'assets/t-pistacho.png' },
+  granola:  { type: 'solid',  name: 'Granola crunchy', img: 'assets/toppings-anim/granola.gif' },
+  oreo:     { type: 'solid',  name: 'Oreo', img: 'assets/toppings-anim/oreo.gif' },
+  pacoca:   { type: 'solid',  name: 'Paçoca (Cacahuete dulce)', img: 'assets/toppings-anim/pacoca.gif' },
+  frutos:   { type: 'liquid', name: 'Salsa de frutos rojos', img: 'assets/toppings-anim/frutos.gif' },
+  choco:    { type: 'liquid', name: 'Chocolate blanco y nocciola', img: 'assets/toppings-anim/choco.gif' },
+  pistacho: { type: 'liquid', name: 'Crema de pistacho', img: 'assets/toppings-anim/pistacho.gif' },
   crema:    { type: 'liquid', name: 'Crema de cacahuete, cacao y avellana', img: 'assets/t-crema.png' },
 };
 const SLOT_OPTIONS = ['pistacho', 'crema'];

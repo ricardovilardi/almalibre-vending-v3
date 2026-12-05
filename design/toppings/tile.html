@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Topping tile 512x512, transparent: photo (design/toppings/<name>.png, 2048 px, base at ~72 %) + «Imagen ilustrativa».
+     ?t=<name>  (render with a transparent background) -->
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:transparent}
+.t{position:relative;width:512px;height:512px}
+.t img{position:absolute;inset:0;width:512px;height:512px}
+.t span{position:absolute;left:0;right:0;top:426px;text-align:center;font:400 21px/1 'Outfit',sans-serif;color:#8E8167;letter-spacing:.2px}</style></head>
+<body><div class="t"><img id="i"><span>Imagen ilustrativa</span></div>
+<script>document.getElementById('i').src=new URLSearchParams(location.search).get('t')+'.png'</script></body></html>

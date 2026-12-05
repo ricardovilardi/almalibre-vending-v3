@@ -74,6 +74,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .book-scroll .card .ph{width:220px;height:220px;aspect-ratio:auto;background:var(--card);border:4px solid transparent;
   border-radius:28px;transition:border-color .2s}
 .book-scroll .card.on .ph{border-color:var(--btn)}
+/* animated topping GIFs carry the card colour as background, so they fill the whole tile */
+.book-scroll .card .ph{overflow:hidden}
+.book-scroll .card .ph img[src$=".gif"]{width:100%;height:100%;max-width:none;max-height:none}
 .book-scroll .card .cap{font-size:15px;margin-top:8px}
 .book-scroll .card .nm{font-size:23px;min-height:54px;margin-top:4px;justify-content:center}
 .book-scroll .card .pr{font-size:20px;margin-top:2px}
