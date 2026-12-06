@@ -10,7 +10,7 @@ const TOPPINGS = {
   granola:  { type: 'solid',  name: 'Granola crunchy', img: 'assets/toppings-anim/granola.gif' },
   oreo:     { type: 'solid',  name: 'Oreo', img: 'assets/toppings-anim/oreo.gif' },
   pacoca:   { type: 'solid',  name: 'Paçoca (Cacahuete dulce)', img: 'assets/toppings-anim/pacoca.gif' },
-  frutos:   { type: 'liquid', name: 'Salsa de frutos rojos', img: 'assets/toppings-anim/frutos.gif' },
+  frutos:   { type: 'liquid', name: 'Salsa de frutos rojos', img: 'assets/toppings-anim/frutos.gif?v=2' },
   choco:    { type: 'liquid', name: 'Chocolate blanco y nocciola', img: 'assets/toppings-anim/choco.gif' },
   pistacho: { type: 'liquid', name: 'Crema de pistacho', img: 'assets/toppings-anim/pistacho.gif' },
   crema:    { type: 'liquid', name: 'Crema de cacahuete, cacao y avellana', img: 'assets/toppings-anim/crema.gif' },
