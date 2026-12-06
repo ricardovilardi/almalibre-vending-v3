@@ -13,7 +13,7 @@ const TOPPINGS = {
   frutos:   { type: 'liquid', name: 'Salsa de frutos rojos', img: 'assets/toppings-anim/frutos.gif' },
   choco:    { type: 'liquid', name: 'Chocolate blanco y nocciola', img: 'assets/toppings-anim/choco.gif' },
   pistacho: { type: 'liquid', name: 'Crema de pistacho', img: 'assets/toppings-anim/pistacho.gif' },
-  crema:    { type: 'liquid', name: 'Crema de cacahuete, cacao y avellana', img: 'assets/t-crema.png' },
+  crema:    { type: 'liquid', name: 'Crema de cacahuete, cacao y avellana', img: 'assets/toppings-anim/crema.gif' },
 };
 const SLOT_OPTIONS = ['pistacho', 'crema'];
 
@@ -71,8 +71,7 @@ function card(id) {
   const t = TOPPINGS[id], on = state.picked.has(id);
   return `<button class="card${on ? ' on' : ''}" data-id="${id}" aria-pressed="${on}">
     <img class="mark" src="export/onctuo_bg_diy_selected_mark.png" alt="">
-    <div class="ph"><img src="${t.img}" alt=""></div>
-    <div class="cap">Imagen ilustrativa</div>
+    <div class="ph"><img src="${t.img}" alt=""><div class="cap">Imagen ilustrativa</div></div>
     <div class="nm">${t.name}</div>
     <div class="pr">+${eur(PRICE_EXTRA)}</div></button>`;
 }

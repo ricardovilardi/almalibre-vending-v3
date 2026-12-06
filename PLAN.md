@@ -35,11 +35,13 @@ Note: the provider's "alpha" full screens are fully opaque, apart from a 1 px ed
 - Topping images: no background, NO text (the app draws "Imagen ilustrativa"). Delivery 06_toppings = per topping .gif (animated, #F5F1E8 card colour, 12 fps) + .mp4 (24 fps) + .png (still, transparent), 512×512.
 - Topping animation (approved 2026-12-06): food on a turntable, static camera, turns ~15° one way and back, 5 s seamless loop, eased.
   Source = one-way seedance_2_0 clip per topping (start frame only), frames via build/vframes, cut at the ~15° frame
-  (granola 20, cookie 24, paçoca 20, chocolate 16 SRC_POW 1.5, nocciola 10 SRC_POW 2, pistacho 20, frutos rojos orbit/cw_f 22 SRC_POW 2).
+  (granola 20, cookie 24, paçoca 20, chocolate 16 SRC_POW 1.5, nocciola 10 SRC_POW 2, pistacho 20, frutos rojos orbit/cw_f 22 SRC_POW 2,
+  crema de cacahuete 12 SRC_POW 1.5 — still = assets/higgsfield/toppings-v3/crema_D.png, swirled dollop so it differs from the pistachio smear).
   `SRC_POW=… build/flow_pingpong <frames> <last> <out> 2.5 24` (scripts/flow_pingpong.swift: Vision optical-flow in-betweens,
   one warped source per in-between, no cross-fade ghosting) → `build/bg_fix <out> <fixed>` (scripts/bg_fix.swift: background
   exactly #F5F1E8) → scripts/gif_encode.swift (every 2nd frame) / scripts/png_seq_encode.swift cream. Work dir build/topanim/turn.
-  Prototype uses the GIFs from assets/toppings-anim/ (crema de cacahuete still the old PNG).
+  Prototype uses the GIFs from assets/toppings-anim/ (all 7 on-screen toppings incl. crema de cacahuete).
+- «Imagen ilustrativa» is drawn by the app OVER the image, bottom-centred: #8E8167 text on a pill of white 20 %, backdrop blur 8 px, radius 8–10 px. The selected check mark sits above the image (z-index).
 - Primary button (Personaliza start, Siguiente, Pagar): fill #FAB417, text #24142E dark purple (9.6:1)
 - Secondary button (Volver): fill #FFFFFF, text + border #4A1F6E
 

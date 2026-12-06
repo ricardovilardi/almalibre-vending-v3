@@ -56,12 +56,16 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;width:100%}
 .card{position:relative;background:var(--card);border:4px solid transparent;border-radius:36px;color:var(--app-text);
   padding:18px 18px 26px;display:flex;flex-direction:column;align-items:center;text-align:center;transition:border-color .2s}
-.card .ph{width:100%;aspect-ratio:1/.8;display:flex;align-items:center;justify-content:center}
+.card .ph{position:relative;width:100%;aspect-ratio:1/.8;display:flex;align-items:center;justify-content:center}
 .card .ph img{max-width:92%;max-height:86%;object-fit:contain}
-.card .cap{font-size:20px;color:var(--caption);margin-top:4px}
+/* «Imagen ilustrativa» sits over the bottom of the image: same caption colour on a frosted pill
+   (white at 20 % + background blur) */
+.card .cap{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);white-space:nowrap;font-size:20px;line-height:1;
+  color:var(--caption);padding:6px 14px;border-radius:10px;background:rgba(255,255,255,.2);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .card .nm{font-weight:700;font-size:32px;line-height:1.15;margin-top:12px;min-height:74px;display:flex;align-items:center}
 .card .pr{font-weight:400;font-size:24px;margin-top:6px}
-.card .mark{position:absolute;top:-30px;right:-30px;width:120px;height:120px;opacity:0;transform:scale(.6);transition:.2s}
+.card .mark{position:absolute;z-index:2;top:-30px;right:-30px;width:120px;height:120px;opacity:0;transform:scale(.6);transition:.2s}
 .card.on{border-color:var(--btn)}
 .card.on .mark{opacity:1;transform:scale(1)}
 
@@ -77,8 +81,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 /* animated topping GIFs carry the card colour as background, so they fill the whole tile */
 .book-scroll .card .ph{overflow:hidden}
 .book-scroll .card .ph img[src$=".gif"]{width:100%;height:100%;max-width:none;max-height:none}
-.book-scroll .card .cap{font-size:15px;margin-top:8px}
-.book-scroll .card .nm{font-size:23px;min-height:54px;margin-top:4px;justify-content:center}
+.book-scroll .card .cap{font-size:13px;bottom:10px;padding:5px 10px;border-radius:8px}
+.book-scroll .card .nm{font-size:23px;min-height:54px;margin-top:10px;justify-content:center}
 .book-scroll .card .pr{font-size:20px;margin-top:2px}
 .book-scroll .card .mark{top:-24px;right:-24px;width:84px;height:84px}
 
